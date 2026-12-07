@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#30232c">
+  <title>What am I made of after the holidays? · GURU</title>
+  <link rel="icon" href="data:,">
+  <link rel="preload" as="image" href="assets/table.webp">
+  <link rel="stylesheet" href="assets/type.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="game.js"></script>
+</head>
+<body>
+<main class="table" id="game">
+  <header class="masthead">
+    <div class="signature"><b>GURU</b><span>Language school</span></div>
+    <nav aria-label="Game settings">
+      <button id="sound" type="button" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><g class="waves"><path d="M15 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/></g><path class="mute-cross" d="m16 9 5 6m0-6-5 6"/></svg><span>Sound on</span></button>
+      <button id="restart" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5v6h6M4 10a8 8 0 1 1 1 7"/></svg>Start again</button>
+    </nav>
+  </header>
+  <section class="heading" aria-labelledby="title">
+    <h1 id="title">What am I made of <span class="accent">after the holidays?</span></h1>
+    <p>You've enjoyed the holidays. Now let's find out what you're made of!</p>
+    <p class="instructions">Choose your festive food and divide <strong>100%</strong> between your favourite dishes.</p>
+  </section>
+  <div class="playfield">
+    <section class="food-group left" id="foods-left" aria-label="Festive dishes, first selection"></section>
+    <section class="composition" aria-label="Your festive composition">
+      <h2>Your festive composition</h2>
+      <p class="total"><span id="total">0</span><span class="denominator"> / 100%</span></p>
+      <div class="figure-frame" aria-hidden="true">
+        <div class="figure">
+          <img class="figure-base" alt="" src="assets/figure-outline.webp">
+          <div class="figure-fill" id="layers"></div>
+        </div>
+        <div class="sparkles" id="sparkles"></div>
+      </div>
+      <p id="remaining">100% left to fill</p>
+    </section>
+    <section class="food-group right" id="foods-right" aria-label="Festive dishes, second selection"></section>
+    <section class="talk" aria-labelledby="talk-heading">
+      <h2 id="talk-heading">Let's talk</h2>
+      <p class="model">I consist of …% …, …% … and …% …</p>
+      <p id="answer"></p>
+      <div class="talk-actions"><button id="toggle-answer" type="button" aria-controls="answer" aria-expanded="true">Hide my answer</button><details id="example"><summary>Example</summary><p>I consist of 30% Olivier salad, 25% mandarins, 20% red caviar sandwiches and 25% roast chicken.</p></details></div>
+    </section>
+  </div>
+  <section id="finished" hidden aria-labelledby="finished-title">
+    <div class="recipe-title"><h2 id="finished-title">Your holiday recipe is complete!</h2><p id="nickname"></p></div>
+    <div class="questions"><h3>Tell me more!</h3><ul>
+      <li>What did you eat the most during the holidays?</li>
+      <li>What is your favourite New Year's dish?</li>
+      <li>What did you eat too much of?</li>
+      <li>What food are you tired of eating?</li>
+    </ul></div>
+  </section>
+  <p id="status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
+</main>
+</body>
+</html>
